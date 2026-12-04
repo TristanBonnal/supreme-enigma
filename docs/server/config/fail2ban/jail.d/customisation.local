@@ -1,0 +1,16 @@
+[apache-auth]
+enabled = true
+port = http,https
+filter = apache-auth
+logpath = /var/www/html/supreme-enigma/var/log/access.log
+maxretry = 10
+findtime = 600
+bantime = 3600
+
+[apache-badbots]
+enabled = true
+port = http,https
+filter = apache-badbots
+logpath = /var/www/html/supreme-enigma/var/log/access.log
+maxretry = 10
+bantime = 3600

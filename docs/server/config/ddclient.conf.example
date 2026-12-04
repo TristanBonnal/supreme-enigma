@@ -1,0 +1,14 @@
+# /etc/ddclient.conf: OVH DynHost updates for the domains served by the Pi.
+# The DynHost logins and passwords are created in the OVH manager
+# (Domain > DynHost > Manage access); the real values are in the backup archive.
+
+protocol=dyndns2
+# use=web is broken: it reads 1.0.1.1 out of Cloudflare's __cf_bm cookie.
+use=cmd, cmd="curl -s -4 -m 10 https://ipv4.icanhazip.com"
+ssl=yes
+server=www.ovh.com
+login=<dynhost-login-tristan-bonnal.fr>
+password='<dynhost-password-tristan-bonnal.fr>'
+tristan-bonnal.fr
+
+protocol=dyndns2, server=www.ovh.com, login=<dynhost-login-caissio.app>, password='<dynhost-password-caissio.app>' caissio.app

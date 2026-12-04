@@ -1,0 +1,5 @@
+# Appended to /etc/dhcpcd.conf: fixed LAN address, so that the box can forward
+# ports 80, 443 and the SSH port to the Pi.
+interface wlan0
+static ip_address=<pi-lan-ip>/24
+static routers=<box-lan-ip>
