@@ -283,7 +283,7 @@ Codes attendus : 200, sauf 404 à la racine des deux API (foodtruckapi, mypiggyb
 
 ## Points à revoir à la prochaine installation
 
-- Renouvellement des certificats non automatisé sur le Pi actuel (voir étape 7).
+- Le renouvellement automatique des certificats a manqué jusqu'au 05/12/2026 (timer de l'étape 7 ajouté ce jour-là) : ne pas l'oublier.
 - `/var/www/html/my-piggy-bank-api/var` pèse 2 Go (logs) : à purger ou faire tourner.
 - `ServerSignature On` et `ServerTokens OS` dans `security.conf` : passer à `Off` / `Prod`.
 - phpMyAdmin installé et exposé sur `/phpmyadmin` pour tous les vhosts (la règle `Require local` vise un mauvais chemin) : ne pas le réinstaller, ou le restreindre au réseau local.
